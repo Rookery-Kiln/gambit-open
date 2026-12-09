@@ -13,6 +13,7 @@ A browser based chess game built with vanilla ts,html and css
 - css
 - vite
 - vitest
+<!--
 ## To start
 ```bash
 git clone https://github.com/Rookery-Kiln/gambit-open.git
@@ -34,6 +35,7 @@ Run tests
 ```bash
 npm test
 ```
+-->
 ![gambit-op2](./asset/image/gambit-op2.png)
 
 ## license
